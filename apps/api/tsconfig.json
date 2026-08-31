@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.tsbuildinfo",
+    "moduleDetection": "force",
+    "types": ["bun"],
+    "noEmit": true
+  },
+  "include": ["src"]
+}

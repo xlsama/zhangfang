@@ -1,0 +1,48 @@
+import * as stylex from '@stylexjs/stylex'
+import { color } from './tokens.stylex'
+
+export const lightTheme = stylex.createTheme(color, {
+  paper: '#F9F9F7',
+  surface: '#FCFCFB',
+  wash: '#F0EFEC',
+  hover: '#F2F1EE',
+  ink: '#0B0B0B',
+  ink2: '#52514E',
+  ink3: '#898781',
+  rule: '#E1E0D9',
+  ruleSoft: '#EDECE7',
+  baseline: '#C3C2B7',
+  onInk: '#FCFCFB',
+  expense: '#D03B3B',
+  income: '#006300',
+  s1: '#2A78D6',
+  s2: '#EB6834',
+  s3: '#1BAF7A',
+  s4: '#EDA100',
+  s5: '#E87BA4',
+  s6: '#008300',
+  sOther: '#898781',
+})
+
+export const darkTheme = stylex.createTheme(color, {
+  paper: '#0D0D0D',
+  surface: '#1A1A19',
+  wash: '#232322',
+  hover: '#212120',
+  ink: '#FFFFFF',
+  ink2: '#C3C2B7',
+  ink3: '#898781',
+  rule: '#2C2C2A',
+  ruleSoft: '#232321',
+  baseline: '#383835',
+  onInk: '#0B0B0B',
+  expense: '#E66767',
+  income: '#0CA30C',
+  s1: '#3987E5',
+  s2: '#D95926',
+  s3: '#199E70',
+  s4: '#C98500',
+  s5: '#D55181',
+  s6: '#008300',
+  sOther: '#898781',
+})

@@ -1,0 +1,15 @@
+{
+  "name": "zhangfang",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.1.0",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm -r build",
+    "lint": "oxlint --fix"
+  },
+  "devDependencies": {
+    "oxlint": "^1.80.0",
+    "oxlint-tsgolint": "^7.0.2001"
+  }
+}
